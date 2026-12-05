@@ -1,0 +1,134 @@
+{
+  "buildId": "47511200222",
+  "builtAt": "2026-12-05T11:03:14.968230+00:00",
+  "naturalEarthRelease": "v5.1.2",
+  "maxFileBytes": 104857600,
+  "totalSizeBytes": 191930523,
+  "archives": [
+    {
+      "file": "world-low.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 5,
+      "bounds": [
+        -180,
+        -85.0511,
+        180,
+        85.0511
+      ],
+      "sizeBytes": 15729398,
+      "noSimplifyMaxzoom": false,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 13996
+    },
+    {
+      "file": "world-mid-w.pmtiles",
+      "minzoom": 6,
+      "maxzoom": 8,
+      "bounds": [
+        -180,
+        -85.0511,
+        0,
+        85.0511
+      ],
+      "sizeBytes": 16645898,
+      "noSimplifyMaxzoom": false,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 5161
+    },
+    {
+      "file": "world-mid-e.pmtiles",
+      "minzoom": 6,
+      "maxzoom": 8,
+      "bounds": [
+        0,
+        -85.0511,
+        180,
+        85.0511
+      ],
+      "sizeBytes": 22098988,
+      "noSimplifyMaxzoom": false,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 8967
+    },
+    {
+      "file": "world-high-nw.pmtiles",
+      "minzoom": 9,
+      "maxzoom": 10,
+      "bounds": [
+        -180,
+        0,
+        0,
+        85.0511
+      ],
+      "sizeBytes": 41706579,
+      "noSimplifyMaxzoom": true,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 3806
+    },
+    {
+      "file": "world-high-ne.pmtiles",
+      "minzoom": 9,
+      "maxzoom": 10,
+      "bounds": [
+        0,
+        0,
+        180,
+        85.0511
+      ],
+      "sizeBytes": 59519468,
+      "noSimplifyMaxzoom": true,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 7284
+    },
+    {
+      "file": "world-high-sw.pmtiles",
+      "minzoom": 9,
+      "maxzoom": 10,
+      "bounds": [
+        -180,
+        -85.0511,
+        0,
+        0
+      ],
+      "sizeBytes": 17066857,
+      "noSimplifyMaxzoom": true,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 1399
+    },
+    {
+      "file": "world-high-se.pmtiles",
+      "minzoom": 9,
+      "maxzoom": 10,
+      "bounds": [
+        0,
+        -85.0511,
+        180,
+        0
+      ],
+      "sizeBytes": 19163335,
+      "noSimplifyMaxzoom": true,
+      "attribution": "Natural Earth v5.1.2 (public domain)",
+      "license": "Public Domain",
+      "featureCount": 1777
+    }
+  ],
+  "names": {
+    "file": "names.json",
+    "placeCount": 13997,
+    "sizeBytes": 2854530
+  },
+  "silhouettes": {
+    "folder": "silhouettes",
+    "zoom": 4,
+    "groupCount": 180,
+    "placeCount": 6655,
+    "totalSizeBytes": 8738660,
+    "largestGroupBytes": 691340
+  }
+}
